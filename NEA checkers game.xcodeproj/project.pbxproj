@@ -1,0 +1,557 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		9CB171B82CF3BE6900CAC9FD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9CB1719F2CF3BE6700CAC9FD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9CB171A62CF3BE6700CAC9FD;
+			remoteInfo = "NEA checkers game";
+		};
+		9CB171C22CF3BE6900CAC9FD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9CB1719F2CF3BE6700CAC9FD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9CB171A62CF3BE6700CAC9FD;
+			remoteInfo = "NEA checkers game";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		9CB171A72CF3BE6700CAC9FD /* NEA checkers game.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "NEA checkers game.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9CB171B72CF3BE6900CAC9FD /* NEA checkers gameTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "NEA checkers gameTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9CB171C12CF3BE6900CAC9FD /* NEA checkers gameUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "NEA checkers gameUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		9CB171A92CF3BE6700CAC9FD /* NEA checkers game */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "NEA checkers game";
+			sourceTree = "<group>";
+		};
+		9CB171BA2CF3BE6900CAC9FD /* NEA checkers gameTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "NEA checkers gameTests";
+			sourceTree = "<group>";
+		};
+		9CB171C42CF3BE6900CAC9FD /* NEA checkers gameUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "NEA checkers gameUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9CB171A42CF3BE6700CAC9FD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9CB171B42CF3BE6900CAC9FD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9CB171BE2CF3BE6900CAC9FD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		9CB1719E2CF3BE6700CAC9FD = {
+			isa = PBXGroup;
+			children = (
+				9CB171A92CF3BE6700CAC9FD /* NEA checkers game */,
+				9CB171BA2CF3BE6900CAC9FD /* NEA checkers gameTests */,
+				9CB171C42CF3BE6900CAC9FD /* NEA checkers gameUITests */,
+				9CB171A82CF3BE6700CAC9FD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9CB171A82CF3BE6700CAC9FD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9CB171A72CF3BE6700CAC9FD /* NEA checkers game.app */,
+				9CB171B72CF3BE6900CAC9FD /* NEA checkers gameTests.xctest */,
+				9CB171C12CF3BE6900CAC9FD /* NEA checkers gameUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9CB171A62CF3BE6700CAC9FD /* NEA checkers game */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9CB171CB2CF3BE6900CAC9FD /* Build configuration list for PBXNativeTarget "NEA checkers game" */;
+			buildPhases = (
+				9CB171A32CF3BE6700CAC9FD /* Sources */,
+				9CB171A42CF3BE6700CAC9FD /* Frameworks */,
+				9CB171A52CF3BE6700CAC9FD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				9CB171A92CF3BE6700CAC9FD /* NEA checkers game */,
+			);
+			name = "NEA checkers game";
+			packageProductDependencies = (
+			);
+			productName = "NEA checkers game";
+			productReference = 9CB171A72CF3BE6700CAC9FD /* NEA checkers game.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9CB171B62CF3BE6900CAC9FD /* NEA checkers gameTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9CB171CE2CF3BE6900CAC9FD /* Build configuration list for PBXNativeTarget "NEA checkers gameTests" */;
+			buildPhases = (
+				9CB171B32CF3BE6900CAC9FD /* Sources */,
+				9CB171B42CF3BE6900CAC9FD /* Frameworks */,
+				9CB171B52CF3BE6900CAC9FD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9CB171B92CF3BE6900CAC9FD /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				9CB171BA2CF3BE6900CAC9FD /* NEA checkers gameTests */,
+			);
+			name = "NEA checkers gameTests";
+			packageProductDependencies = (
+			);
+			productName = "NEA checkers gameTests";
+			productReference = 9CB171B72CF3BE6900CAC9FD /* NEA checkers gameTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		9CB171C02CF3BE6900CAC9FD /* NEA checkers gameUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9CB171D12CF3BE6900CAC9FD /* Build configuration list for PBXNativeTarget "NEA checkers gameUITests" */;
+			buildPhases = (
+				9CB171BD2CF3BE6900CAC9FD /* Sources */,
+				9CB171BE2CF3BE6900CAC9FD /* Frameworks */,
+				9CB171BF2CF3BE6900CAC9FD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9CB171C32CF3BE6900CAC9FD /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				9CB171C42CF3BE6900CAC9FD /* NEA checkers gameUITests */,
+			);
+			name = "NEA checkers gameUITests";
+			packageProductDependencies = (
+			);
+			productName = "NEA checkers gameUITests";
+			productReference = 9CB171C12CF3BE6900CAC9FD /* NEA checkers gameUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9CB1719F2CF3BE6700CAC9FD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1610;
+				LastUpgradeCheck = 1610;
+				TargetAttributes = {
+					9CB171A62CF3BE6700CAC9FD = {
+						CreatedOnToolsVersion = 16.1;
+					};
+					9CB171B62CF3BE6900CAC9FD = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 9CB171A62CF3BE6700CAC9FD;
+					};
+					9CB171C02CF3BE6900CAC9FD = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 9CB171A62CF3BE6700CAC9FD;
+					};
+				};
+			};
+			buildConfigurationList = 9CB171A22CF3BE6700CAC9FD /* Build configuration list for PBXProject "NEA checkers game" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 9CB1719E2CF3BE6700CAC9FD;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9CB171A82CF3BE6700CAC9FD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9CB171A62CF3BE6700CAC9FD /* NEA checkers game */,
+				9CB171B62CF3BE6900CAC9FD /* NEA checkers gameTests */,
+				9CB171C02CF3BE6900CAC9FD /* NEA checkers gameUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9CB171A52CF3BE6700CAC9FD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9CB171B52CF3BE6900CAC9FD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9CB171BF2CF3BE6900CAC9FD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9CB171A32CF3BE6700CAC9FD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9CB171B32CF3BE6900CAC9FD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9CB171BD2CF3BE6900CAC9FD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9CB171B92CF3BE6900CAC9FD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9CB171A62CF3BE6700CAC9FD /* NEA checkers game */;
+			targetProxy = 9CB171B82CF3BE6900CAC9FD /* PBXContainerItemProxy */;
+		};
+		9CB171C32CF3BE6900CAC9FD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9CB171A62CF3BE6700CAC9FD /* NEA checkers game */;
+			targetProxy = 9CB171C22CF3BE6900CAC9FD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		9CB171C92CF3BE6900CAC9FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		9CB171CA2CF3BE6900CAC9FD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		9CB171CC2CF3BE6900CAC9FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"NEA checkers game/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "uk.ricky.NEA-checkers-game";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9CB171CD2CF3BE6900CAC9FD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"NEA checkers game/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "uk.ricky.NEA-checkers-game";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9CB171CF2CF3BE6900CAC9FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "uk.ricky.NEA-checkers-gameTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NEA checkers game.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NEA checkers game";
+			};
+			name = Debug;
+		};
+		9CB171D02CF3BE6900CAC9FD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "uk.ricky.NEA-checkers-gameTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NEA checkers game.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NEA checkers game";
+			};
+			name = Release;
+		};
+		9CB171D22CF3BE6900CAC9FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "uk.ricky.NEA-checkers-gameUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "NEA checkers game";
+			};
+			name = Debug;
+		};
+		9CB171D32CF3BE6900CAC9FD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "uk.ricky.NEA-checkers-gameUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "NEA checkers game";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9CB171A22CF3BE6700CAC9FD /* Build configuration list for PBXProject "NEA checkers game" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9CB171C92CF3BE6900CAC9FD /* Debug */,
+				9CB171CA2CF3BE6900CAC9FD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9CB171CB2CF3BE6900CAC9FD /* Build configuration list for PBXNativeTarget "NEA checkers game" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9CB171CC2CF3BE6900CAC9FD /* Debug */,
+				9CB171CD2CF3BE6900CAC9FD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9CB171CE2CF3BE6900CAC9FD /* Build configuration list for PBXNativeTarget "NEA checkers gameTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9CB171CF2CF3BE6900CAC9FD /* Debug */,
+				9CB171D02CF3BE6900CAC9FD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9CB171D12CF3BE6900CAC9FD /* Build configuration list for PBXNativeTarget "NEA checkers gameUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9CB171D22CF3BE6900CAC9FD /* Debug */,
+				9CB171D32CF3BE6900CAC9FD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9CB1719F2CF3BE6700CAC9FD /* Project object */;
+}
