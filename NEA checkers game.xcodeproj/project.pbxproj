@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		9CC72AD12D6A0F0A004D651C /* GRDB in Frameworks */ = {isa = PBXBuildFile; productRef = 9CC72AD02D6A0F0A004D651C /* GRDB */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		9CB171B82CF3BE6900CAC9FD /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +56,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9CC72AD12D6A0F0A004D651C /* GRDB in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +83,7 @@
 				9CB171A92CF3BE6700CAC9FD /* NEA checkers game */,
 				9CB171BA2CF3BE6900CAC9FD /* NEA checkers gameTests */,
 				9CB171C42CF3BE6900CAC9FD /* NEA checkers gameUITests */,
+				9CC72ACF2D6A0F0A004D651C /* Frameworks */,
 				9CB171A82CF3BE6700CAC9FD /* Products */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +96,13 @@
 				9CB171C12CF3BE6900CAC9FD /* NEA checkers gameUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		9CC72ACF2D6A0F0A004D651C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -112,6 +125,7 @@
 			);
 			name = "NEA checkers game";
 			packageProductDependencies = (
+				9CC72AD02D6A0F0A004D651C /* GRDB */,
 			);
 			productName = "NEA checkers game";
 			productReference = 9CB171A72CF3BE6700CAC9FD /* NEA checkers game.app */;
@@ -195,6 +209,9 @@
 			);
 			mainGroup = 9CB1719E2CF3BE6700CAC9FD;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				9CC72AC62D6A08E8004D651C /* XCRemoteSwiftPackageReference "GRDB.swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 9CB171A82CF3BE6700CAC9FD /* Products */;
 			projectDirPath = "";
@@ -552,6 +569,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		9CC72AC62D6A08E8004D651C /* XCRemoteSwiftPackageReference "GRDB.swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/groue/GRDB.swift.git";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9CC72AD02D6A0F0A004D651C /* GRDB */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9CC72AC62D6A08E8004D651C /* XCRemoteSwiftPackageReference "GRDB.swift" */;
+			productName = GRDB;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 9CB1719F2CF3BE6700CAC9FD /* Project object */;
 }
